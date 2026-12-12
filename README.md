@@ -14,5 +14,5 @@ Which sampling location has the highest average nitrate concentration, and how m
 The highest average Nitrate as N concentration was found in ROMAN RIVER BOUNSTEAD BRIDGE with a value of 10.16, every other sample point had different concentrations, with the highest difference being 5.43. The concentrations' classifications ranged from Moderate to Very High, High being the mode. 
 
 ## Data collection
-The	Data source for this project is https://environment.data.gov.uk/water-quality/api-docs 
+The	Data source for this project is https://environment.data.gov.uk/water-quality
 This project contains public sector information licensed under the Open Government Licence v3.0.
